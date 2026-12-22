@@ -8,9 +8,13 @@
 
 .copy-style {
   float: right;
+  padding: 0;
+  border: 0;
+  background: transparent;
   font-size: 15px;
   color: #717171;
   margin: 5px 5px 0px 0px;
+  cursor: pointer;
 }
 
 .copy-style:hover {

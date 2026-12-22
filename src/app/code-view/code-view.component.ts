@@ -4,13 +4,14 @@ import { Title } from '@angular/platform-browser';
 
 
 @Component({
+  standalone: false,
   selector: 'app-code-view',
   templateUrl: './code-view.component.html',
   styleUrls: ['./code-view.component.css']
 })
 export class CodeViewComponent implements OnInit {
 
-  references: any[] = [
+  references: { title: string; code: string }[] = [
     {
       title: 'Console log Remove',
       code: `window.console.log = function(){}`
