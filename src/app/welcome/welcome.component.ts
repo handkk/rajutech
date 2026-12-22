@@ -16,7 +16,7 @@ export class WelcomeComponent implements OnInit {
   ) { }
 
   ngOnInit(): void {
-    this.title.setTitle('Rajesh Keerthi - Technology Analyst');
+    this.title.setTitle('Rajesh Keerthi - Technology Lead');
   }
 
 }
